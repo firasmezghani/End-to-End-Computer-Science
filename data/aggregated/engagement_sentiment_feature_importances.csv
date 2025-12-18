@@ -1,0 +1,12 @@
+feature,importance
+sentiment_prob_positive,0.32465858858159435
+sentiment_prob_negative,0.32445408528842085
+sentiment_prob_neutral,0.22087671586637386
+text_length,0.09285345060686763
+word_count,0.035644903044643
+sentiment_is_negative,0.0005997980196677472
+sentiment_is_positive,0.0005488360176745641
+sentiment_is_neutral,0.0003324192970501097
+has_url,3.1149743879907775e-05
+has_hashtag,5.3533828100174616e-08
+has_media,0.0
